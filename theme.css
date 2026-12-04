@@ -1344,6 +1344,14 @@ input[type="checkbox"]:checked {
   box-shadow: inset 0 0 2px var(--user-bg-white);
 }
 
+/* Toggle 開關：關閉狀態使用低調中性軌道色，避免與開啟狀態的強調色同色 */
+.checkbox-container:not(.is-enabled) {
+  background-color: color-mix(in srgb, var(--user-text-faint) 45%, var(--user-bg-pink-deep));
+}
+.checkbox-container:not(.is-enabled):hover {
+  background-color: color-mix(in srgb, var(--user-text-faint) 60%, var(--user-bg-pink-deep));
+}
+
 /* 去除 external-link 的 icon */
 .external-link {
   background-image: none;
